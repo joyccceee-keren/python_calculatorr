@@ -24,6 +24,10 @@ A clean, interactive command-line calculator written in Python. Supports basic a
    python calculator.py
    ```
 
+## Contributing
+
+Contributions are welcome! Please open an issue or submit a pull request if you have suggestions for improvement.
+
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
