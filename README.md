@@ -23,3 +23,7 @@ A clean, interactive command-line calculator written in Python. Supports basic a
    ```bash
    python calculator.py
    ```
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
