@@ -9,6 +9,11 @@ A clean, interactive command-line calculator written in Python. Supports basic a
 * Safe division (handles division-by-zero errors gracefully).
 * Input validation (checks for invalid inputs and numbers).
 
+## Technology Stack
+
+* **Language**: Python 3.x
+* **Libraries**: Built using Python's standard library (no external runtime dependencies).
+
 ## How to Run
 
 1. Make sure you have Python installed (version 3.6 or higher).
