@@ -8,3 +8,13 @@ A clean, interactive command-line calculator written in Python. Supports basic a
 * Arithmetic operations: Addition, Subtraction, Multiplication, Division.
 * Safe division (handles division-by-zero errors gracefully).
 * Input validation (checks for invalid inputs and numbers).
+
+## How to Run
+
+1. Make sure you have Python installed (version 3.6 or higher).
+2. Clone or download the repository.
+3. Open a terminal in the project directory.
+4. Run the script:
+   ```bash
+   python calculator.py
+   ```
